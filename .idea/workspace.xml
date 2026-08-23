@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="2137dbd8-bb47-435e-b487-aa1456589649" name="Default" comment="Small changes" />
+    <list default="true" id="2137dbd8-bb47-435e-b487-aa1456589649" name="Default" comment="Small changes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -320,20 +322,8 @@
       <workItem from="1782368203170" duration="78000" />
       <workItem from="1783323144748" duration="466000" />
       <workItem from="1783324394882" duration="837000" />
-    </task>
-    <task id="LOCAL-00337" summary="Small changes">
-      <created>1746479889717</created>
-      <option name="number" value="00337" />
-      <option name="presentableId" value="LOCAL-00337" />
-      <option name="project" value="LOCAL" />
-      <updated>1746479889717</updated>
-    </task>
-    <task id="LOCAL-00338" summary="Small changes">
-      <created>1746480012044</created>
-      <option name="number" value="00338" />
-      <option name="presentableId" value="LOCAL-00338" />
-      <option name="project" value="LOCAL" />
-      <updated>1746480012044</updated>
+      <workItem from="1783325436608" duration="71000" />
+      <workItem from="1785082805985" duration="19000" />
     </task>
     <task id="LOCAL-00339" summary="Small changes">
       <created>1746480117936</created>
@@ -664,7 +654,21 @@
       <option name="project" value="LOCAL" />
       <updated>1783325262606</updated>
     </task>
-    <option name="localTasksCounter" value="386" />
+    <task id="LOCAL-00386" summary="Small changes">
+      <created>1783325497125</created>
+      <option name="number" value="00386" />
+      <option name="presentableId" value="LOCAL-00386" />
+      <option name="project" value="LOCAL" />
+      <updated>1783325497125</updated>
+    </task>
+    <task id="LOCAL-00387" summary="Small changes">
+      <created>1785082814219</created>
+      <option name="number" value="00387" />
+      <option name="presentableId" value="LOCAL-00387" />
+      <option name="project" value="LOCAL" />
+      <updated>1785082814219</updated>
+    </task>
+    <option name="localTasksCounter" value="388" />
     <servers />
   </component>
   <component name="ToolWindowManager">
