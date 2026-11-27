@@ -324,20 +324,8 @@
       <workItem from="1783324394882" duration="837000" />
       <workItem from="1783325436608" duration="71000" />
       <workItem from="1785082805985" duration="19000" />
-    </task>
-    <task id="LOCAL-00339" summary="Small changes">
-      <created>1746480117936</created>
-      <option name="number" value="00339" />
-      <option name="presentableId" value="LOCAL-00339" />
-      <option name="project" value="LOCAL" />
-      <updated>1746480117936</updated>
-    </task>
-    <task id="LOCAL-00340" summary="Small changes">
-      <created>1746480225811</created>
-      <option name="number" value="00340" />
-      <option name="presentableId" value="LOCAL-00340" />
-      <option name="project" value="LOCAL" />
-      <updated>1746480225811</updated>
+      <workItem from="1787526057588" duration="45000" />
+      <workItem from="1791692512942" duration="45000" />
     </task>
     <task id="LOCAL-00341" summary="Small changes">
       <created>1746480354043</created>
@@ -668,7 +656,21 @@
       <option name="project" value="LOCAL" />
       <updated>1785082814219</updated>
     </task>
-    <option name="localTasksCounter" value="388" />
+    <task id="LOCAL-00388" summary="Small changes">
+      <created>1787526086072</created>
+      <option name="number" value="00388" />
+      <option name="presentableId" value="LOCAL-00388" />
+      <option name="project" value="LOCAL" />
+      <updated>1787526086073</updated>
+    </task>
+    <task id="LOCAL-00389" summary="Small changes">
+      <created>1791692547513</created>
+      <option name="number" value="00389" />
+      <option name="presentableId" value="LOCAL-00389" />
+      <option name="project" value="LOCAL" />
+      <updated>1791692547513</updated>
+    </task>
+    <option name="localTasksCounter" value="390" />
     <servers />
   </component>
   <component name="ToolWindowManager">
